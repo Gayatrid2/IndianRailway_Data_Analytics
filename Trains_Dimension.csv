@@ -1,0 +1,6 @@
+﻿Train_ID,Train_Type,Number_of_Coaches,Average_Per_Seat_Price
+TRN100,Duronto Express ,19,"₹2,700.00"
+TRN200,Garib Rath Express,20,"₹1,000.00"
+TRN300,Vande Bharat Express,16,"₹2,000.00"
+TRN400,Rajdhani Express,22,"₹3,000.00"
+TRN500,Shatabdi Express,15,"₹1,400.00"
