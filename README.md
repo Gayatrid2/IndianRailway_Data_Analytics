@@ -56,6 +56,6 @@ This project showcases end-to-end data analysis and visualization in Power BI us
 - Delivered a clean, modeled dataset integrated with Power BI.
 - Designed interactive dashboards to track revenue, performance, and utilization.
 - Extracted business insights for Indian Railways with actionable solutions.
-- 
+  
 DAX Functions – SWITCH, IF, SUM, COUNT, AVERAGE.
 shboarding – Interactive visual reports with drill-through.
